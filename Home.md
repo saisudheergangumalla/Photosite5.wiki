@@ -3,7 +3,7 @@ In this project, we will create a Ruby on Rails application that implements only
 
 [Dockerize Rails application  ](https://github.com/saisudheergangumalla/Photosite5/wiki/Dockerize)
 
-[Bucket S3 Images Upload in Rails Application  ](https://github.com/saisudheergangumalla/Photosite5/wiki/CreateS3Bucket)
+[Bucket S3 Images Upload in Rails Application  ](https://github.com/saisudheergangumalla/Photosite5/wiki#creates3bucket-)
 
 [Demonstration of EC2 launching Instance](https://github.com/saisudheergangumalla/Photosite5/wiki/EC2Instance)
 
