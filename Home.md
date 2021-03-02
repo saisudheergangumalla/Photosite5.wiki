@@ -19,7 +19,7 @@ All the necessary data related to the photosite application should be stored und
 Host Images on Amazon S3 and access the image using a generated public link in code.
 Steps to host the images on S3 are listed below:
 ### CreateS3Bucket : 
-Click Create Bucket, enter the name of the bucket, and choose Region: US Standard
+Click Create Bucket, enter the name of the bucket and choose Region: US Standard
 ![image](https://user-images.githubusercontent.com/79665183/109681593-79625200-7b32-11eb-80e0-dceb292f2f9c.png)
 
 
@@ -29,7 +29,7 @@ Once created, click on the bucket name in the list on the left and add the folde
 
 
 ### Public access to images
-Make all the uploaded folder to public by clicking on permissions —> Deselect Block all public access and return to overview select folder and then click on Actions and select Make public option. By this all the images in folder made public.
+Make all the uploaded folder to the public by clicking on permissions —> Deselect Block all public access and return to overview select folder and then click on Actions and select Make public option. By this, all the images in the folder made public.
 ![image](https://user-images.githubusercontent.com/79665183/109682526-5a17f480-7b33-11eb-8abe-c9a1c4de26a7.png)
 
 
