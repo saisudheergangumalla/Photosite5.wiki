@@ -24,6 +24,8 @@ Click Create Bucket, enter the name of the bucket, and choose Region: US Standar
 
 ### Upload folder images to the S3 Bucket : 
 Once created, click on the bucket name in the list on the left and add the folder then click Upload
+![image](https://user-images.githubusercontent.com/79665183/109681923-cba37300-7b32-11eb-910e-6cafbe1101fb.png)
+
 
 ### Public access to images
 Make all the uploaded folder to public by clicking on permissions —> Deselect Block all public access and return to overview select folder and then click on Actions and select Make public option. By this all the images in folder made public.
