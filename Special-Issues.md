@@ -16,7 +16,7 @@ To configure a replacement EC2 instance press "Launch". This instance can be add
 ### sudo service docker start
 And then, run the rails service directly,
 
-### sudo docker run -it -p 3000:3000 laxmanreddy403/photositeproject
+### sudo docker run -it -p 3000:3000 sramini2/Photosite5
 And let’s check to EC2-IP:3000. Yeah! It’s working! Now, you are free to turn off any EC2 instance if you like!.
 
 ## Uploading EC2 Instance to S3 bucket
