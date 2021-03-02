@@ -5,3 +5,10 @@ In this project, we will create a Ruby on Rails application that implements only
 
 [Bucket S3 Images Upload in Rails Application  ](https://github.com/saisudheergangumalla/Photosite5/wiki/CreateS3Bucket)
 
+[Demonstration of EC2 launching Instance](https://github.com/saisudheergangumalla/Photosite5/wiki/EC2Instance)
+
+[Connecting EC2 with Putty and Running Docker](https://github.com/saisudheergangumalla/Photosite5/wiki/LoginEC2usingPutty)
+
+[Demonstration of Application working successfully deployed via Docker on Ec2](https://github.com/saisudheergangumalla/Photosite5/wiki/TestRailsApplication)
+
+
