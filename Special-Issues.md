@@ -36,6 +36,7 @@ And let’s check to EC2-IP:3000. Yeah! It’s working! Now, you are free to tur
 
 Option - Use Elastic IP
 Go to EC2 console, Press on the Elastic IPs.
+
 ![image](https://user-images.githubusercontent.com/79665183/109694123-4a061200-7b3f-11eb-9427-ff76623d9f30.png)
 
 
