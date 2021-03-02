@@ -12,7 +12,8 @@ In this project, we will create a Ruby on Rails application that implements only
 [Demonstration of Application working successfully deployed via Docker on Ec2](https://github.com/saisudheergangumalla/Photosite5/wiki/TestRailsApplication)
 
 ## 1. YouTube Video
-.....
+[Group 5 YouTube Video](https://www.youtube.com/watch?v=UXZGyMnqNC4)
+
 ## 2. Develop the Photosite app with the image files stored in AWS S3 services.
 All the necessary data related to the photosite application should be stored under the SQL-Lite database. Configure the rails application and make sure it is connected to the database successfully. The core logic needs to be implemented.
 Host Images on Amazon S3 and access the image using a generated public link in code.
