@@ -35,7 +35,7 @@ And let’s check to EC2-IP:3000. Yeah! It’s working! Now, you are free to tur
 # ISSUE 2 - what happens when you reboot an instance and what can be done?
 
 Option - Use Elastic IP
-Go to EC2 console, Press on the Elastic IPs.
+Go to EC2 console, Press on the [Elastic IPs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html).
 
 ![image](https://user-images.githubusercontent.com/79665183/109694123-4a061200-7b3f-11eb-9427-ff76623d9f30.png)
 
