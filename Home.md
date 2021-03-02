@@ -19,6 +19,7 @@ Host Images on Amazon S3 and access the image using a generated public link in c
 Steps to host the images on S3 are listed below:
 ### CreateS3Bucket : 
 Click Create Bucket, enter the name of the bucket, and choose Region: US Standard
+![image](https://user-images.githubusercontent.com/79665183/109681593-79625200-7b32-11eb-80e0-dceb292f2f9c.png)
 
 
 ### Upload folder images to the S3 Bucket : 
