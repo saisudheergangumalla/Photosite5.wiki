@@ -1,5 +1,5 @@
 # Project R_AWS - Simple PhotoSite in Ruby on Rails deploying to AWS
-In this project, we will create a Ruby on Rails application that implements only a part of a Photo Sharing site specifically only the comments section with data that already entered into a SQL-Lite database.
+In this project, we will create a Ruby on Rails application that implements only a part of a Photo Sharing site specifically only the comments section with data that already entered into an SQL-Lite database.
 
 [Dockerize Rails application  ](https://github.com/saisudheergangumalla/Photosite5/wiki/Dockerize)
 
