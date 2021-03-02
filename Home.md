@@ -11,4 +11,4 @@ In this project, we will create a Ruby on Rails application that implements only
 
 [Demonstration of Application working successfully deployed via Docker on Ec2](https://github.com/saisudheergangumalla/Photosite5/wiki/TestRailsApplication)
 
-[Discussion of anything NOT working](https://github.com/saisudheergangumalla/Photosite5/wiki/Discussion of anything NOT working)
+[Discussion of anything NOT working](https://github.com/saisudheergangumalla/Photosite5/wiki/DiscussionofanythingNOTworking)
