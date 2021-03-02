@@ -1,7 +1,8 @@
 ##  Login EC2 instance using Putty
 Open Putty give Ip4 DNS address of Instance in Host Name and load ppk file in Auth as shown in below.
 
-![](https://github.com/saisudheergangumalla/Photosite5/wiki/LoginEC2usingPutty/1.png)
+![image](https://user-images.githubusercontent.com/79665183/109680841-bda12280-7b31-11eb-80e5-5331937a6b44.png)
+
 
 ## Install and run Docker
 By giving following commands in terminal
