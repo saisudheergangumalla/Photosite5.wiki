@@ -34,3 +34,4 @@ Make all the uploaded folder to public by clicking on permissions —> Deselect 
 
 ### We can access S3 uploaded images using the object URL as shown below. So we can use these in our project.
 
+![image](https://user-images.githubusercontent.com/79665183/109682742-8cc1ed00-7b33-11eb-9652-f8258f2bc870.png)
