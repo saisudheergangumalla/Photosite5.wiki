@@ -18,6 +18,6 @@
 * Create the new key pair download pem file and follow the steps as shown in this Link to convert .pem to .ppk using puttygen and then choose the Launch Instances.
 ![image](https://user-images.githubusercontent.com/79665183/109689196-e88f7480-7b39-11eb-8336-ece64224c64e.png)
 
-* This will be redirected to instances and instance will be running as shown below
+* This will be redirected to instances and the instance will be running as shown below
 ![image](https://user-images.githubusercontent.com/79665183/109689250-f513cd00-7b39-11eb-98d0-95d1aaafc38f.png)
 
